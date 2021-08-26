@@ -1,1 +1,1 @@
-Welcome to the opensearch-knn-perf-tool wiki!
+Welcome to the `opensearch-knn-perf-tool` wiki! The wiki is intended to help you install, setup, and run the performance tool. The tool is designed for running regression tests against the k-NN OpenSearch plugin and the various k-NN libraries that it utilizes (at the moment just NMSLIB). 
