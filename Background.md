@@ -2,4 +2,4 @@ OpenSearch’s [k-NN plugin](https://opensearch.org/docs/search-plugins/knn/inde
 
 There have been reports that the k-NN plugin adds potentially a 5x performance overhead compared to the library (NMSLIB) itself but at the time, there weren’t any ways to validate/disprove that claim. Moreover, the k-NN plugin also lacked a robust tool to catch any performance regressions that would come from new changes. 
 
-This tool intends to accurately measure and compare the performance of the k-NN plugin versus k-NN libraries. Ultimately, the goal of the tool is to strengthen the plugin’s CI and development workflow, detecting any potential performance issues before it’s too late.
+This tool intends to accurately measure and compare the performance of the k-NN plugin versus k-NN libraries. The ultimate goal of the tool is to strengthen the plugin’s CI and development workflow, detecting any potential performance issues before it’s too late.
