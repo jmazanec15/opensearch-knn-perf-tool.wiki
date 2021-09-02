@@ -189,9 +189,16 @@ interface in order to be easily defined and aggregated. To do so, we provide a
 base `Step` interface that should be extended for every new step. After
 extending the base `Step`, you need to define the `label` and `measures`
 attributes which define the name of the step and the metrics that it should
-profile. The available `measures` are the profile decorators found in the
-[`profile` module](https://github.com/jmazanec15/opensearch-knn-perf-tool/blob/main/okpt/test/profile.py).
-For now, we only support the `took` measure. Lastly, the actual step logic
+profile. Currently, the available `measures` are:
+
+| Measure | Description |
+| --- | --- |
+| `took` | Measures the time took for a step |
+
+The `measures` are simply profile [decorators](https://www.python.org/dev/peps/pep-0318/)
+found in the [`profile` module](https://github.com/jmazanec15/opensearch-knn-perf-tool/blob/main/okpt/test/profile.py). 
+For now, we only support the `took` measure, but we hope to add more measures such as `memory`
+or `disk` in the future. Lastly, the actual step logic
 should go in an overriden `_action` method which gets profiled in the `execute`
 method.
 
